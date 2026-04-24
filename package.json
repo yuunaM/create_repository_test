@@ -68,7 +68,7 @@
     "@vercel/blob": "^2.0.0",
     "@vercel/edge-config": "^1.4.0",
     "ably": "^2.13.0",
-    "ai": "^6.0.116",
+    "ai": "^6.0.168",
     "aws-amplify": "^6.15.9",
     "dayjs": "^1.11.13",
     "dotenv": "^17.2.3",
