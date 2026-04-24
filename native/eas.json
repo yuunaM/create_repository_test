@@ -1,0 +1,50 @@
+{
+  "cli": {
+    "version": ">= 7.6.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "SAMPLE_ENV": "SAMPLE_ENV",
+        "ORIGIN": "http://localhost:3000",
+        "SUPABASE_URL": "https://owqulfuifratdrqdiyom.supabase.co",
+        "SUPABASE_PUBLISHABLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93cXVsZnVpZnJhdGRycWRpeW9tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MTExOTg5MjksImV4cCI6MjAyNjc3NDkyOX0.xa95259Jst7NQ1YPCe-99v4bNXoO2PdjkqAE4Ax2UYg"
+      }
+    },
+    "development-simulator": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      },
+      "env": {
+        "SAMPLE_ENV": "SAMPLE_ENV",
+        "ORIGIN": "http://localhost:3000",
+        "SUPABASE_URL": "https://owqulfuifratdrqdiyom.supabase.co",
+        "SUPABASE_PUBLISHABLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93cXVsZnVpZnJhdGRycWRpeW9tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MTExOTg5MjksImV4cCI6MjAyNjc3NDkyOX0.xa95259Jst7NQ1YPCe-99v4bNXoO2PdjkqAE4Ax2UYg"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "SAMPLE_ENV": "SAMPLE_ENV",
+        "ORIGIN": "http://localhost:3000",
+        "SUPABASE_URL": "https://owqulfuifratdrqdiyom.supabase.co",
+        "SUPABASE_PUBLISHABLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93cXVsZnVpZnJhdGRycWRpeW9tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MTExOTg5MjksImV4cCI6MjAyNjc3NDkyOX0.xa95259Jst7NQ1YPCe-99v4bNXoO2PdjkqAE4Ax2UYg"
+      }
+    },
+    "production": {
+      "env": {
+        "ORIGIN": "http://localhost:3000",
+        "SUPABASE_URL": "https://owqulfuifratdrqdiyom.supabase.co",
+        "SUPABASE_PUBLISHABLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93cXVsZnVpZnJhdGRycWRpeW9tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MTExOTg5MjksImV4cCI6MjAyNjc3NDkyOX0.xa95259Jst7NQ1YPCe-99v4bNXoO2PdjkqAE4Ax2UYg"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
